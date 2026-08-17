@@ -1,0 +1,484 @@
+
+  price  age  yard  sqft  rooms  lajolla  culd  fence  pool  view
+-------  ---  ----  ----  -----  -------  ----  -----  ----  ----
+ 650000   12  4200  1850      4        1     0      1     1     0
+ 890000    5  6100  2400      5        1     1      0     1     1
+ 420000   34  3100  1400      3        0     0      1     0     0
+ 575000   18  3800  1700      4        0     1      0     0     0
+1250000    8  8200  3100      6        1     1      1     1     1
+ 399000   41  2900  1250      3        0     0      0     0     0
+ 715000   15  5200  2050      4        1     0      1     1     1
+ 480000   27  3400  1500      3        0     1      0     0     0
+ 960000    6  7000  2700      5        1     1      1     1     1
+ 510000   22  3600  1600      4        0     0      0     0     0
+
+... 10 more observations (showing 10 of 20)
+
+                                                   The FREQ Procedure
+
+                                     Cumulative    Cumulative
+lajolla    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+0                 10     50.00           10        50.00
+1                 10     50.00           20       100.00
+
+                                  Cumulative    Cumulative
+culd    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+0              10     50.00           10        50.00
+1              10     50.00           20       100.00
+
+                                     Cumulative    Cumulative
+lajolla    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+0                 10     50.00           10        50.00
+1                 10     50.00           20       100.00
+
+                                   Cumulative    Cumulative
+fence    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+0               10     50.00           10        50.00
+1               10     50.00           20       100.00
+                                                The UNIVARIATE Procedure
+                                                    Variable:  price
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                   696950.000000    Sum Observations      13939000.000000
+Std Deviation          269450.215107    Variance              72603418421.052628
+Skewness                    0.687567    Kurtosis                   -0.659220
+Uncorrected SS        11094251000000.000000    Corrected SS          1379464950000.000000
+Coeff Variation            38.661341    Std Error Mean          60250.899753
+
+                Basic Statistical Measures                
+
+Location                 Variability                      
+--------  -------------  -------------  ------------------
+Mean      696950.000000  Std Deviation       269450.215107
+Median    627500.000000  Variance       72603418421.052628
+Mode                  .  Range               875000.000000
+
+ Quantiles (Definition 5) 
+
+Quantile          Estimate
+----------  --------------
+0% Min       375000.000000
+1%           375000.000000
+5%           387000.000000
+10%          409500.000000
+25% Q1       467500.000000
+50% Median   627500.000000
+75% Q3       910000.000000
+90%         1115000.000000
+95%         1215000.000000
+99%         1250000.000000
+100% Max    1250000.000000
+
+              Extreme Observations               
+
+        Lowest                   Highest
+        Value       Obs           Value       Obs
+-------------  --------  --------------  --------
+375000.000000        13   930000.000000        17
+399000.000000         6   960000.000000         9
+420000.000000         3  1050000.000000        12
+440000.000000        20  1180000.000000        19
+455000.000000        16  1250000.000000         5
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  11.56746    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  age
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                       17.700000    Sum Observations          354.000000
+Std Deviation              11.965301    Variance                  143.168421
+Skewness                    0.590127    Kurtosis                   -0.902077
+Uncorrected SS           8986.000000    Corrected SS             2720.200000
+Coeff Variation            67.600569    Std Error Mean              2.675523
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      17.700000  Std Deviation   11.965301
+Median    14.500000  Variance       143.168421
+Mode              .  Range           38.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       3.000000
+1%           3.000000
+5%           3.500000
+10%          4.500000
+25% Q1       7.500000
+50% Median  14.500000
+75% Q3      28.000000
+90%         36.000000
+95%         39.500000
+99%         41.000000
+100% Max    41.000000
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+3.000000        12  29.000000        16
+4.000000        19  31.000000        20
+5.000000         2  34.000000         3
+6.000000         9  38.000000        13
+7.000000        17  41.000000         6
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   6.61553    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  yard
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                     4920.000000    Sum Observations        98400.000000
+Std Deviation            1873.808393    Variance              3511157.894737
+Skewness                    0.555737    Kurtosis                   -1.189790
+Uncorrected SS        550840000.000000    Corrected SS          66712000.000000
+Coeff Variation            38.085536    Std Error Mean            418.996294
+
+             Basic Statistical Measures             
+
+Location               Variability                  
+--------  -----------  -------------  --------------
+Mean      4920.000000  Std Deviation     1873.808393
+Median    4300.000000  Variance       3511157.894737
+Mode                .  Range             5500.000000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min      2700.000000
+1%          2700.000000
+5%          2800.000000
+10%         2950.000000
+25% Q1      3300.000000
+50% Median  4300.000000
+75% Q3      6600.000000
+90%         7900.000000
+95%         8100.000000
+99%         8200.000000
+100% Max    8200.000000
+
+            Extreme Observations            
+
+       Lowest                 Highest
+      Value       Obs        Value       Obs
+-----------  --------  -----------  --------
+2700.000000        13  6900.000000        17
+2900.000000         6  7000.000000         9
+3000.000000        20  7800.000000        12
+3100.000000         3  8000.000000        19
+3200.000000        16  8200.000000         5
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  11.74235    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  sqft
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                     2010.000000    Sum Observations        40200.000000
+Std Deviation             625.468246    Variance               391210.526316
+Skewness                    0.487965    Kurtosis                   -1.117495
+Uncorrected SS        88235000.000000    Corrected SS          7433000.000000
+Coeff Variation            31.117823    Std Error Mean            139.858952
+
+            Basic Statistical Measures             
+
+Location               Variability                 
+--------  -----------  -------------  -------------
+Mean      2010.000000  Std Deviation     625.468246
+Median    1875.000000  Variance       391210.526316
+Mode                .  Range            1900.000000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min      1200.000000
+1%          1200.000000
+5%          1225.000000
+10%         1300.000000
+25% Q1      1475.000000
+50% Median  1875.000000
+75% Q3      2550.000000
+90%         3000.000000
+95%         3075.000000
+99%         3100.000000
+100% Max    3100.000000
+
+            Extreme Observations            
+
+       Lowest                 Highest
+      Value       Obs        Value       Obs
+-----------  --------  -----------  --------
+1200.000000        13  2650.000000        17
+1250.000000         6  2700.000000         9
+1350.000000        20  2950.000000        12
+1400.000000         3  3050.000000        19
+1450.000000        16  3100.000000         5
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  14.37162    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+                                                   The FREQ Procedure
+
+Table of lajolla by rooms
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+lajolla |         3 |         4 |         5 |         6 |      Total
+--------+-----------+-----------+-----------+-----------+-----------
+0       |         6 |         4 |         0 |         0 |         10
+        |     30.00 |     20.00 |      0.00 |      0.00 |      50.00
+        |     60.00 |     40.00 |      0.00 |      0.00 |     100.00
+        |    100.00 |     57.14 |      0.00 |      0.00 |      50.00
+--------+-----------+-----------+-----------+-----------+-----------
+1       |         0 |         3 |         4 |         3 |         10
+        |      0.00 |     15.00 |     20.00 |     15.00 |      50.00
+        |      0.00 |     30.00 |     40.00 |     30.00 |     100.00
+        |      0.00 |     42.86 |    100.00 |    100.00 |      50.00
+--------+-----------+-----------+-----------+-----------+-----------
+Total   |         6 |         7 |         4 |         3 |         20
+
+                    The CORR Procedure
+          10 Variables:    price   age   yard   sqft   rooms   lajolla   culd   fence   pool   view
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+price           20  696950.00000  269450.21511  13939000.00000  375000.00000  1250000.00000
+age             20      17.70000      11.96530       354.00000       3.00000       41.00000
+yard            20    4920.00000    1873.80839     98400.00000    2700.00000     8200.00000
+sqft            20    2010.00000     625.46825     40200.00000    1200.00000     3100.00000
+rooms           20       4.20000       1.05631        84.00000       3.00000        6.00000
+lajolla         20       0.50000       0.51299        10.00000       0.00000        1.00000
+culd            20       0.50000       0.51299        10.00000       0.00000        1.00000
+fence           20       0.50000       0.51299        10.00000       0.00000        1.00000
+pool            20       0.55000       0.51042        11.00000       0.00000        1.00000
+view            20       0.40000       0.50262         8.00000       0.00000        1.00000
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+               price       age      yard      sqft     rooms   lajolla      culd     fence      pool      view
+--------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------
+price      1.00000  -0.86988   0.99084   0.99203   0.96678   0.80171   0.39048   0.50661   0.80308   0.87222
+              .       <.0001    <.0001    <.0001    <.0001    <.0001    0.0887    0.0226    <.0001    <.0001
+age       -0.86988   1.00000  -0.87602  -0.89800  -0.89031  -0.80601  -0.47160  -0.41158  -0.86781  -0.74037
+            <.0001      .       <.0001    <.0001    <.0001    <.0001    0.0358    0.0714    <.0001    0.0002
+yard       0.99084  -0.87602   1.00000   0.99766   0.96577   0.81583   0.36137   0.50921   0.81884   0.90195
+            <.0001    <.0001      .       <.0001    <.0001    <.0001    0.1175    0.0218    <.0001    <.0001
+sqft       0.99203  -0.89800   0.99766   1.00000   0.97267   0.82017   0.38548   0.50850   0.82265   0.88228
+            <.0001    <.0001    <.0001      .       <.0001    <.0001    0.0932    0.0221    <.0001    <.0001
+rooms      0.96678  -0.89031   0.96577   0.97267   1.00000   0.77703   0.38851   0.38851   0.76142   0.83270
+            <.0001    <.0001    <.0001    <.0001      .       <.0001    0.0905    0.0905    <.0001    <.0001
+lajolla    0.80171  -0.80601   0.81583   0.82017   0.77703   1.00000   0.20000   0.40000   0.90453   0.81650
+            <.0001    <.0001    <.0001    <.0001    <.0001      .       0.3979    0.0806    <.0001    <.0001
+culd       0.39048  -0.47160   0.36137   0.38548   0.38851   0.20000   1.00000  -0.20000   0.30151   0.20412
+            0.0887    0.0358    0.1175    0.0932    0.0905    0.3979      .       0.3979    0.1964    0.3880
+fence      0.50661  -0.41158   0.50921   0.50850   0.38851   0.40000  -0.20000   1.00000   0.50252   0.40825
+            0.0226    0.0714    0.0218    0.0221    0.0905    0.0806    0.3979      .       0.0239    0.0739
+pool       0.80308  -0.86781   0.81884   0.82265   0.76142   0.90453   0.30151   0.50252   1.00000   0.73855
+            <.0001    <.0001    <.0001    <.0001    <.0001    <.0001    0.1964    0.0239      .       0.0002
+view       0.87222  -0.74037   0.90195   0.88228   0.83270   0.81650   0.20412   0.40825   0.73855   1.00000
+            <.0001    0.0002    <.0001    <.0001    <.0001    <.0001    0.3880    0.0739    0.0002      .
+                                     The TTEST Procedure                                     
+                              Paired Difference:  price - pool                               
+
+       N         Mean      Std Dev     Std Err      Minimum       Maximum   t Value  Pr > |t|
+--------  -----------  -----------  ----------  -----------  ------------  --------  --------
+      20  696949.4500  269449.8052  60250.8081  375000.0000  1249999.0000     11.57    <.0001
+
+      DF   t Value  Pr > |t|
+--------  --------  --------
+      19     11.57    <.0001
+
+                                                   The FREQ Procedure
+
+Table of lajolla by rooms
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+lajolla |         3 |         4 |         5 |         6 |      Total
+--------+-----------+-----------+-----------+-----------+-----------
+0       |         6 |         4 |         0 |         0 |         10
+        |     30.00 |     20.00 |      0.00 |      0.00 |      50.00
+        |     60.00 |     40.00 |      0.00 |      0.00 |     100.00
+        |    100.00 |     57.14 |      0.00 |      0.00 |      50.00
+--------+-----------+-----------+-----------+-----------+-----------
+1       |         0 |         3 |         4 |         3 |         10
+        |      0.00 |     15.00 |     20.00 |     15.00 |      50.00
+        |      0.00 |     30.00 |     40.00 |     30.00 |     100.00
+        |      0.00 |     42.86 |    100.00 |    100.00 |      50.00
+--------+-----------+-----------+-----------+-----------+-----------
+Total   |         6 |         7 |         4 |         3 |         20
+
+Statistics for Table of lajolla by rooms
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                3 13.1429       0.0043
+Likelihood Ratio Chi-Square               3 18.1652       0.0004
+Mantel-Haenszel Chi-Square                1 11.4717       0.0007
+
+Phi Coefficient                      0.8106
+Contingency Coefficient              0.6297
+Cramer's V                           0.8106
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+
+    The ANOVA Procedure     
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+rooms            4  3 4 5 6 
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+Dependent Variable: price
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+rooms                    3 1305733938095.2380 435244646031.7460      94.45     0.0000
+Error                   16 73731011904.7620 4608188244.0476          .          .
+Corrected Total         19 1379464950000.0000                          .          .
+
+R-Square: 0.9466  Root MSE: 67883.6375  Mean: 696950.0000
+
+
+Tukey's Studentized Range (HSD) Test for price
+
+Alpha                            0.05
+Error Degrees of Freedom         16
+Error Mean Square                4608188244.047619
+
+Level of          -----------rooms----------
+rooms                 N         Mean      Std Dev
+
+3.0                   6  428166.6667   38185.9486
+4.0                   7  609285.7143   79970.2326
+5.0                   4  906250.0000   49895.7246
+6.0                   3 1160000.0000  101488.9157
+
+Comparisons significant at the 0.05 level are indicated by ***.
+
+Comparison             Difference      Std Err  Significant
+------------------------------------------------------------
+3.0 - 4.0            -181119.0476   37766.9694          ***
+3.0 - 5.0            -478083.3333   43818.6996          ***
+3.0 - 6.0            -731833.3333   48000.9804          ***
+4.0 - 5.0            -296964.2857   42548.3216          ***
+4.0 - 6.0            -550714.2857   46844.1603          ***
+5.0 - 6.0            -253750.0000   51846.9846          ***
+
+Means with the same letter are not significantly different.
+
+   Lines Group rooms                    Mean
+----------------------------------------------
+             A 6.0              1160000.0000
+             B 5.0               906250.0000
+             C 4.0               609285.7143
+             D 3.0               428166.6667
+
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: price                                                
+
+Source                 DF       Sum of Squares          Mean Square   F Value    Pr > F
+---------------  --------  -------------------  -------------------  --------  --------
+Model                   1  1354317173048.32715  1354317173048.32715    969.38    <.0001
+Error                  18    25147776951.67287     1397098719.53738                    
+Corrected Total        19  1379464950000.00000                                         
+
+Root MSE       37377.78377    R-Square            0.9818
+Dependent Mean  696950.00000    Adj R-Sq            0.9808
+Coeff Var          5.36305
+
+                        Parameter Estimates                         
+
+Variable         DF     Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  -----------  --------------  --------  --------
+Intercept         1  -4058.55019     24016.47718     -0.17    0.8677
+yard              1    142.48141         4.57627     31.13    <.0001
+
+                                 Factors Influencing the Price of a House in California
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: price                                                
+
+Source                 DF       Sum of Squares         Mean Square   F Value    Pr > F
+---------------  --------  -------------------  ------------------  --------  --------
+Model                   6  1362338193025.35645  227056365504.22607    172.35    <.0001
+Error                  13    17126756974.64348    1317442844.20334                    
+Corrected Total        19  1379464950000.00000                                        
+
+Root MSE       36296.59549    R-Square            0.9876
+Dependent Mean  696950.00000    Adj R-Sq            0.9819
+Coeff Var          5.20792
+
+                         Parameter Estimates                          
+
+Variable         DF       Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  -------------  --------------  --------  --------
+Intercept         1  -634960.54154    357318.34915     -1.78    0.0990
+yard              1     -194.32575       217.83501     -0.89    0.3886
+sqft              1     1069.12661       651.71520      1.64    0.1249
+lajolla           1   -57733.57421     72158.67345     -0.80    0.4380
+pool              1    71369.28619     81270.38842      0.88    0.3958
+view              1    49984.33770     89690.18272      0.56    0.5868
+age               1     6139.47459      4117.76517      1.49    0.1598
+
