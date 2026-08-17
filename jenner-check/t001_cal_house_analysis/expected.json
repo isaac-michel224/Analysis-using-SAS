@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T11:10:06Z",
+  "_captured_run_id": "r_c109a6cf403e4cc684b49fbc84a4bb56",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.house (20 rows, 10 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 10 variables",
+    "NOTE: PROC ANOVA: 20 observations, 1 effects analyzed",
+    "NOTE: PROC REG: processed 1 job(s) in batch",
+    "NOTE: PROC TTEST statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

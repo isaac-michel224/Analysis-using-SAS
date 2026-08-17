@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cal_house_analysis",
+  "source_file": "Cal-House-Analysis.sas",
+  "source_blob_sha": "5e14cd58ca55efe42e7c3115b636311648ec5f05",
+  "source_commit": "389920d9f1061c1d16e08cc39b110e9d93ccae3e",
+  "notes": "Full script: PRINT, FREQ (x3), UNIVARIATE, CORR, TTEST, ANOVA, and REG (x2) against a California house-price dataset. Original proc import read a private local Stata path ('/home/u59144967/My SAS files/modified house data.dta'); replaced with an inline datalines block (20 rows) shaped to the columns the script reads (price, age, yard, sqft, rooms, lajolla, culd, fence, pool, view). All PROC logic and options left exactly as authored."
+}
